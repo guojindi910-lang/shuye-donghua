@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""书页动起来：只挪原画自己的像素，不生成新画面。一页（一个镜头）一份 JSON 配置，字段说明见 references/配置说明.md"""
+"""书页动起来：只挪原画自己的像素，不生成新画面。一页（一个镜头）一份 JSON 配置，字段说明见 references/config.md"""
 import cv2, numpy as np, math, json, subprocess, shutil, sys
 from pathlib import Path
 from functools import lru_cache
