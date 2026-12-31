@@ -59,7 +59,7 @@ sh "$S/run.sh" 出片 示例/配置.json 示例/成片.mp4
 
 ## 它怎么工作
 
-一个镜头写一份 `配置.json`，AI 负责看图量坐标、设计动作、检查画面，脚本负责抠图、补底、变形、口型和出片。字段说明在 [references/配置说明.md](references/配置说明.md)，常见毛病在 [references/毛病和改法.md](references/毛病和改法.md)。
+一个镜头写一份 `配置.json`，AI 负责看图量坐标、设计动作、检查画面，脚本负责抠图、补底、变形、口型和出片。字段说明在 [references/config.md](references/config.md)，常见毛病在 [references/troubleshooting.md](references/troubleshooting.md)。
 
 ## 用之前
 
